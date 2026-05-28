@@ -1,0 +1,790 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CedarsConnect Support Lebanon</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garant:wght@400;600;700&family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="logo">
+        <svg class="logo-cedar" viewBox="0 0 40 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M20 2 L30 14 L26 14 L34 24 L28 24 L36 35 L22 35 L22 46 L18 46 L18 35 L4 35 L12 24 L6 24 L14 14 L10 14 Z" fill="#007A3D"/>
+        </svg>
+        <span><span class="logo-cedars">Cedars</span><span class="logo-connect">Connect</span></span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#donate">Donate</a></li>
+        <li><a href="#supply">Supply Drives</a></li>
+        <li><a href="#events">Events</a></li>
+        <li><a href="#get-involved" class="nav-cta">Get Involved</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+      <h1>Connect. <span class="accent-give">Give.</span> <span class="accent-rebuild">Rebuild.</span></h1>
+      <p class="hero-sub">CedarsConnect is your trusted gateway to support Lebanon through verified donations, community supply drives, and meaningful fundraising events.</p>
+      <div class="hero-actions">
+        <a href="#donate" class="btn btn-primary">Start Giving</a>
+        <a href="#about" class="btn btn-outline">Learn More</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="about-with-banners">
+      <div class="about-banner about-banner-left">
+        <img src="banner-left.webp" alt="Destroyed buildings in Lebanon" style="object-position: center 30%;" />
+
+      </div>
+      <div class="about-inner">
+        <div class="mission-label">Our Mission</div>
+        <h2>What is <span class="inline-cedars">Cedars</span><span class="inline-connect">Connect</span>?</h2>
+        <p>CedarsConnect is a platform built for students and community members who want to support Lebanon but aren't sure where to start. Every organization listed has been researched and verified for legitimacy and real impact, so you can give with confidence.</p>
+        <p>The Cedar tree, symbol of Lebanon, represents the country's <em>strength, resilience, eternity, and holiness</em>. It stands at the center of the Lebanese flag just as Lebanon stands at the center of our hearts.</p>
+        <p>Whatever you're able to offer, there's a place for you here. CedarsConnect exists to make that connection simple, transparent, and meaningful.</p>
+      </div>
+      <div class="about-banner about-banner-right">
+        <img src="banner-right.webp" alt="War damage in Lebanon" style="object-position: center 40%;" />
+
+      </div>
+    </div>
+  </section>
+
+  <!-- DONATE -->
+  <section id="donate" class="section-alt">
+    <div class="container">
+      <h2 class="section-title">NGO Directory</h2>
+      <p class="section-sub">39 verified organizations sourced and verified all operating in or for Lebanon.</p>
+
+      <!-- Search + Filter -->
+      <div class="dir-controls">
+        <div class="dir-search">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+          <input type="text" id="orgSearch" placeholder="Search organizations…" autocomplete="off" />
+        </div>
+        <div class="dir-filters" id="categoryFilters">
+          <button class="filter-btn active" data-cat="all">All <span class="filter-count">39</span></button>
+          <button class="filter-btn" data-cat="Children">Children <span class="filter-count">5</span></button>
+          <button class="filter-btn" data-cat="Crisis Response">Crisis Response <span class="filter-count">1</span></button>
+          <button class="filter-btn" data-cat="Culture">Culture <span class="filter-count">6</span></button>
+          <button class="filter-btn" data-cat="Education">Education <span class="filter-count">3</span></button>
+          <button class="filter-btn" data-cat="Environment">Environment <span class="filter-count">5</span></button>
+          <button class="filter-btn" data-cat="Healthcare">Healthcare <span class="filter-count">6</span></button>
+          <button class="filter-btn" data-cat="Human Rights">Human Rights <span class="filter-count">2</span></button>
+          <button class="filter-btn" data-cat="Mental Health">Mental Health <span class="filter-count">1</span></button>
+          <button class="filter-btn" data-cat="Poverty Alleviation">Poverty Alleviation <span class="filter-count">6</span></button>
+          <button class="filter-btn" data-cat="Refugees">Refugees <span class="filter-count">2</span></button>
+          <button class="filter-btn" data-cat="Social Welfare">Social Welfare <span class="filter-count">1</span></button>
+          <button class="filter-btn" data-cat="Women's Rights">Women's Rights <span class="filter-count">1</span></button>
+        </div>
+      </div>
+
+      <div class="org-count-bar">
+        <span id="orgCountLabel">Showing all 48 organizations</span>
+      </div>
+
+      <div class="org-grid" id="orgGrid">
+
+        <!-- ── A ── -->
+        <div class="org-card" data-cat="Culture" data-name="aflamuna">
+          <div class="org-header"><span class="org-category">Culture</span></div>
+          <div class="org-body">
+            <h3>AFLAMUNA</h3>
+            <p>Supporting independent Arab cinema and nurturing a new generation of Lebanese filmmakers.</p>
+            <div class="org-tags"><span class="tag">Film</span><span class="tag">Arts</span><span class="tag">Furn El Chebbak</span></div>
+          </div>
+          <div class="org-footer"><a href="https://aflamuna.org/" target="_blank" rel="noopener" class="btn btn-sm btn-primary">Visit</a></div>
+        </div>
+
+        <div class="org-card" data-cat="Healthcare" data-name="ajialouna">
+          <div class="org-header"><span class="org-category">Healthcare</span></div>
+          <div class="org-body">
+            <h3>Ajialouna</h3>
+            <p>Providing access to healthcare for youth, women, and elderly populations across Beirut.</p>
+            <div class="org-tags"><span class="tag">Access to Care</span><span class="tag">Women</span><span class="tag">Elderly</span></div>
+          </div>
+          <div class="org-footer"><a href="https://ajialouna.org/medical-healthcare/" target="_blank" rel="noopener" class="btn btn-sm btn-primary">Visit</a></div>
+        </div>
+
+        <div class="org-card" data-cat="Human Rights" data-name="alef act for human rights">
+          <div class="org-header"><span class="org-category">Human Rights</span></div>
+          <div class="org-body">
+            <h3>ALEF Act for Human Rights</h3>
+            <p>Supporting Lebanese families and providing legal aid to protect civil liberties and human dignity.</p>
+            <div class="org-tags"><span class="tag">Civil Liberties</span><span class="tag">Legal Aid</span><span class="tag">Beirut</span></div>
+          </div>
+          <div class="org-footer"><a href="https://alefliban.org/contact-us/" target="_blank" rel="noopener" class="btn btn-sm btn-primary">Visit</a></div>
+        </div>
+
+        <div class="org-card" data-cat="Environment" data-name="arc en ciel">
+          <div class="org-header"><span class="org-category">Environment</span></div>
+          <div class="org-body">
+            <h3>Arc En Ciel</h3>
+            <p>Providing social support, environmental protection, and youth empowerment programs across Lebanon.</p>
+            <div class="org-tags"><span class="tag">Social</span><span class="tag">Youth</span><span class="tag">Jisr el Bacha</span></div>
+          </div>
+          <div class="org-footer"><a href="https://arcenciel.org/en/" target="_blank" rel="noopener" class="btn btn-sm btn-primary">Visit</a></div>
+        </div>
+
+        <!-- ── B ── -->
+        <div class="org-card" data-cat="Poverty Alleviation" data-name="bassma">
+          <div class="org-header"><span class="org-category">Poverty Alleviation</span></div>
+          <div class="org-body">
+            <h3>Bassma</h3>
+            <p>Food distribution and connecting children with schools restoring dignity one family at a time.</p>
+            <div class="org-tags"><span class="tag">Food</span><span class="tag">Education</span><span class="tag">Badaro</span></div>
+          </div>
+          <div class="org-footer"><a href="https://www.bassma.org/" target="_blank" rel="noopener" class="btn btn-sm btn-primary">Donate</a></div>
+        </div>
+
+        <div class="org-card" data-cat="Poverty Alleviation" data-name="basmeh zeitooneh">
+          <div class="org-header"><span class="org-category">Poverty Alleviation</span></div>
+          <div class="org-body">
+            <h3>Basmeh &amp; Zeitooneh</h3>
+            <p>Project development and explosion relief for vulnerable communities in the Shatilla area of Beirut.</p>
+            <div class="org-tags"><span class="tag">Explosion Relief</span><span class="tag">Community</span><span class="tag">Shatilla</span></div>
+          </div>
+          <div class="org-footer"><a href="https://www.basmeh-zeitooneh.org/" target="_blank" rel="noopener" class="btn btn-sm btn-primary">Donate</a></div>
+        </div>
+
+        <div class="org-card" data-cat="Poverty Alleviation" data-name="beit el baraka">
+          <div class="org-header"><span class="org-category">Poverty Alleviation</span></div>
+          <div class="org-body">
+            <h3>Beit El Baraka</h3>
+            <p>Food and medicine distribution delivered with dignity to Lebanese families living in poverty.</p>
+            <div class="org-tags"><span class="tag">Food</span><span class="tag">Medicine</span><span class="tag">Beirut</span></div>
+          </div>
+          <div class="org-footer"><a href="https://beitelbaraka.org/" target="_blank" rel="noopener" class="btn btn-sm btn-primary">Donate</a></div>
+        </div>
+
+        <div class="org-card" data-cat="Culture" data-name="beit el fann">
+          <div class="org-header"><span class="org-category">Culture</span></div>
+          <div class="org-body">
+            <h3>Beit El Fann</h3>
+            <p>Supporting local artists, sustainable art, and community development initiatives in Tripoli.</p>
+            <div class="org-tags"><span class="tag">Art</span><span class="tag">Sustainability</span><span class="tag">Tripoli</span></div>
+          </div>
+          <div class="org-footer"><a href="https://www.annalindhfoundation.org/" target="_blank" rel="noopener" class="btn btn-sm btn-primary">Visit</a></div>
+        </div>
+
+        <div class="org-card" data-cat="Healthcare" data-name="braveheart">
+          <div class="org-header"><span class="org-category">Healthcare</span></div>
+          <div class="org-body">
+            <h3>Braveheart Fund</h3>
+            <p>Supporting children with heart diseases at AUB Medical Center, covering surgeries and treatment costs.</p>
+            <div class="org-tags"><span class="tag">Children</span><span class="tag">Cardiac Care</span><span class="tag">AUB</span></div>
+          </div>
+          <div class="org-footer"><a href="https://braveheartfund.org/" target="_blank" rel="noopener" class="btn btn-sm btn-primary">Visit</a></div>
+        </div>
+
+        <!-- ── C ── -->
+        <div class="org-card" data-cat="Culture" data-name="cali for leb">
+          <div class="org-header"><span class="org-category">Culture</span></div>
+          <div class="org-body">
+            <h3>Cali For Leb</h3>
+            <p>Organization supporting the Lebanese community in California through social events.</p>
+            <div class="org-tags"><span class="tag">Community</span><span class="tag">California</span><span class="tag">Diaspora</span></div>
+          </div>
+          <div class="org-footer"><a href="https://www.califorleb.org/" target="_blank" rel="noopener" class="btn btn-sm btn-primary">Visit</a></div>
+        </div>
+
+        <div class="org-card" data-cat="Poverty Alleviation" data-name="caritas lebanon">
+          <div class="org-header"><span class="org-category">Poverty Alleviation</span></div>
+          <div class="org-body">
+            <h3>Caritas Lebanon</h3>
+            <p>Global Catholic organization providing poverty relief, healthcare, and social services across Lebanon.</p>
+            <div class="org-tags"><span class="tag">Global NGO</span><span class="tag">Social Services</span><span class="tag">Sin El Fil</span></div>
+          </div>
+          <div class="org-footer"><a href="https://caritas.org.lb/" target="_blank" rel="noopener" class="btn btn-sm btn-primary">Donate</a></div>
+        </div>
+
+        <div class="org-card" data-cat="Healthcare" data-name="st jude childrens cancer center lebanon">
+          <div class="org-header"><span class="org-category">Healthcare</span></div>
+          <div class="org-body">
+            <h3>Children's Cancer Center Lebanon</h3>
+            <p>Providing free, world-class cancer treatment for children because no child should fight cancer alone.</p>
+            <div class="org-tags"><span class="tag">Cancer</span><span class="tag">Children</span><span class="tag">AUBMC</span></div>
+          </div>
+          <div class="org-footer"><a href="https://www.cccl.org.lb/home/en" target="_blank" rel="noopener" class="btn btn-sm btn-primary">Visit</a></div>
+        </div>
+
+        <!-- ── D ── -->
+        <div class="org-card" data-cat="Culture" data-name="dar el nimer">
+          <div class="org-header"><span class="org-category">Culture</span></div>
+          <div class="org-body">
+            <h3>Dar El Nimer</h3>
+            <p>Supporting local artists and filmmakers a cultural center preserving Lebanese artistic heritage.</p>
+            <div class="org-tags"><span class="tag">Art</span><span class="tag">Heritage</span><span class="tag">Clemenceau</span></div>
+          </div>
+          <div class="org-footer"><a href="https://www.darelnimer.org/" target="_blank" rel="noopener" class="btn btn-sm btn-primary">Visit</a></div>
+        </div>
+
+        <!-- ── E ── -->
+        <div class="org-card" data-cat="Mental Health" data-name="embrace mental health">
+          <div class="org-header"><span class="org-category">Mental Health</span></div>
+          <div class="org-body">
+            <h3>Embrace Lebanon</h3>
+            <p>Mental health resource and suicide prevention hotline providing free, confidential crisis support 24/7.</p>
+            <div class="org-tags"><span class="tag">Crisis Line</span><span class="tag">Suicide Prevention</span><span class="tag">Free</span></div>
+          </div>
+          <div class="org-footer"><a href="https://linktr.ee/embrace_lebanon" target="_blank" rel="noopener" class="btn btn-sm btn-primary">Visit</a></div>
+        </div>
+
+        <div class="org-card" data-cat="Children" data-name="enfants de lumiere">
+          <div class="org-header"><span class="org-category">Children</span></div>
+          <div class="org-body">
+            <h3>Enfants de Lumière</h3>
+            <p>Distributes food and supports families with children in need across Lebanon.</p>
+            <div class="org-tags"><span class="tag">Food</span><span class="tag">Families</span><span class="tag">Jal El Dib</span></div>
+          </div>
+          <div class="org-footer"><a href="https://www.enfantsdelumiere.org/" target="_blank" rel="noopener" class="btn btn-sm btn-primary">Visit</a></div>
+        </div>
+
+        <!-- ── F ── -->
+        <div class="org-card" data-cat="Poverty Alleviation" data-name="foodblessed hunger">
+          <div class="org-header"><span class="org-category">Poverty Alleviation</span></div>
+          <div class="org-body">
+            <h3>FoodBlessed</h3>
+            <p>Hunger-relief and food rescue organization fighting both hunger and food waste simultaneously in Beirut.</p>
+            <div class="org-tags"><span class="tag">Food</span><span class="tag">Hunger</span><span class="tag">Beirut</span></div>
+          </div>
+          <div class="org-footer"><a href="https://foodblessed.org/" target="_blank" rel="noopener" class="btn btn-sm btn-primary">Donate</a></div>
+        </div>
+
+        <!-- ── G ── -->
+        <div class="org-card" data-cat="Environment" data-name="greenpeace">
+          <div class="org-header"><span class="org-category">Environment</span></div>
+          <div class="org-body">
+            <h3>Greenpeace MENA</h3>
+            <p>Environmental initiatives and humanitarian support across the Middle East and North Africa region.</p>
+            <div class="org-tags"><span class="tag">Environment</span><span class="tag">Climate</span><span class="tag">MENA</span></div>
+          </div>
+          <div class="org-footer"><a href="https://www.greenpeace.org/mena/en/" target="_blank" rel="noopener" class="btn btn-sm btn-primary">Visit</a></div>
+        </div>
+
+        <!-- ── H ── -->
+        <div class="org-card" data-cat="Children" data-name="himaya">
+          <div class="org-header"><span class="org-category">Children</span></div>
+          <div class="org-body">
+            <h3>Himaya</h3>
+            <p>Protection of children against abuse and neglect through advocacy, awareness, and direct support.</p>
+            <div class="org-tags"><span class="tag">Child Safety</span><span class="tag">Advocacy</span><span class="tag">Fanar</span></div>
+          </div>
+          <div class="org-footer"><a href="https://www.himaya.org/" target="_blank" rel="noopener" class="btn btn-sm btn-primary">Visit</a></div>
+        </div>
+
+        <div class="org-card" data-cat="Children" data-name="home of hope">
+          <div class="org-header"><span class="org-category">Children</span></div>
+          <div class="org-body">
+            <h3>Home of Hope</h3>
+            <p>Orphanage and school providing a safe home and quality education for children in Tripoli.</p>
+            <div class="org-tags"><span class="tag">Orphanage</span><span class="tag">School</span><span class="tag">Tripoli</span></div>
+          </div>
+          <div class="org-footer"><a href="https://homeofhopelebanon.com/" target="_blank" rel="noopener" class="btn btn-sm btn-primary">Visit</a></div>
+        </div>
+
+        <!-- ── I ── -->
+        <!-- ── K ── -->
+        <div class="org-card" data-cat="Women's Rights" data-name="kafa domestic abuse women">
+          <div class="org-header"><span class="org-category">Women's Rights</span></div>
+          <div class="org-body">
+            <h3>KAFA</h3>
+            <p>Protecting women against violence and domestic abuse a dedicated help center and legal aid provider in Lebanon.</p>
+            <div class="org-tags"><span class="tag">Domestic Violence</span><span class="tag">Legal Aid</span><span class="tag">Badaro</span></div>
+          </div>
+          <div class="org-footer"><a href="https://kafa.org.lb/en/" target="_blank" rel="noopener" class="btn btn-sm btn-primary">Visit</a></div>
+        </div>
+
+        <div class="org-card" data-cat="Social Welfare" data-name="kunhadi road safety">
+          <div class="org-header"><span class="org-category">Social Welfare</span></div>
+          <div class="org-body">
+            <h3>Kunhadi</h3>
+            <p>Raising youth awareness on road safety through campaigns, education, and community engagement.</p>
+            <div class="org-tags"><span class="tag">Road Safety</span><span class="tag">Youth</span><span class="tag">Lebanon</span></div>
+          </div>
+          <div class="org-footer"><a href="https://www.kunhadi.org/" target="_blank" rel="noopener" class="btn btn-sm btn-primary">Visit</a></div>
+        </div>
+
+        <!-- ── L ── -->
+        <div class="org-card" data-cat="Human Rights" data-name="lebanese centre for human rights">
+          <div class="org-header"><span class="org-category">Human Rights</span></div>
+          <div class="org-body">
+            <h3>Lebanese Centre for Human Rights</h3>
+            <p>Advocacy, legal aid, and humanitarian relief for those whose rights have been violated in Lebanon.</p>
+            <div class="org-tags"><span class="tag">Legal Aid</span><span class="tag">Advocacy</span><span class="tag">Dora</span></div>
+          </div>
+          <div class="org-footer"><a href="http://www.cldh-lebanon.org/" target="_blank" rel="noopener" class="btn btn-sm btn-primary">Visit</a></div>
+        </div>
+
+        <div class="org-card" data-cat="Poverty Alleviation" data-name="lebanese food bank">
+          <div class="org-header"><span class="org-category">Poverty Alleviation</span></div>
+          <div class="org-body">
+            <h3>Lebanese Food Bank</h3>
+            <p>Collecting and distributing surplus food to families in need throughout Lebanon.</p>
+            <div class="org-tags"><span class="tag">Food Distribution</span><span class="tag">Hunger</span><span class="tag">Sin El Fil</span></div>
+          </div>
+          <div class="org-footer"><a href="https://lebanesefoodbank.org/home/" target="_blank" rel="noopener" class="btn btn-sm btn-primary">Donate</a></div>
+        </div>
+
+        <div class="org-card" data-cat="Healthcare" data-name="lebanese red cross">
+          <div class="org-header"><span class="org-category">Healthcare</span></div>
+          <div class="org-body">
+            <h3>Lebanese Red Cross</h3>
+            <p>Lebanon's primary emergency response team ambulances, blood banks, and disaster relief nationwide.</p>
+            <div class="org-tags"><span class="tag">Emergency</span><span class="tag">Blood</span><span class="tag">Nationwide</span></div>
+          </div>
+          <div class="org-footer"><a href="https://www.redcross.org.lb/" target="_blank" rel="noopener" class="btn btn-sm btn-primary">Donate</a></div>
+        </div>
+
+        <div class="org-card" data-cat="Refugees" data-name="lebrelief">
+          <div class="org-header"><span class="org-category">Refugees</span></div>
+          <div class="org-body">
+            <h3>Lebrelief</h3>
+            <p>Providing WASH, shelter, construction, skills development, and training for refugees in Tripoli.</p>
+            <div class="org-tags"><span class="tag">Shelter</span><span class="tag">WASH</span><span class="tag">Tripoli</span></div>
+          </div>
+          <div class="org-footer"><a href="https://leb-relief.org/" target="_blank" rel="noopener" class="btn btn-sm btn-primary">Donate</a></div>
+        </div>
+
+        <div class="org-card" data-cat="Culture" data-name="live love beirut">
+          <div class="org-header"><span class="org-category">Culture</span></div>
+          <div class="org-body">
+            <h3>Live Love Beirut</h3>
+            <p>Cultural, environmental, and social initiatives with a massive community and social media presence.</p>
+            <div class="org-tags"><span class="tag">Community</span><span class="tag">Social Media</span><span class="tag">Lebanon</span></div>
+          </div>
+          <div class="org-footer"><a href="https://livelovebeirut.com/about" target="_blank" rel="noopener" class="btn btn-sm btn-primary">Visit</a></div>
+        </div>
+
+        <!-- ── M ── -->
+        <div class="org-card" data-cat="Culture" data-name="maharat">
+          <div class="org-header"><span class="org-category">Culture</span></div>
+          <div class="org-body">
+            <h3>Maharat Foundation</h3>
+            <p>Preserving freedom of expression in the media and supporting independent journalism in Lebanon.</p>
+            <div class="org-tags"><span class="tag">Press Freedom</span><span class="tag">Media</span><span class="tag">Beirut</span></div>
+          </div>
+          <div class="org-footer"><a href="https://maharatfoundation.org/en" target="_blank" rel="noopener" class="btn btn-sm btn-primary">Visit</a></div>
+        </div>
+
+        <div class="org-card" data-cat="Crisis Response" data-name="médecins sans frontières msf">
+          <div class="org-header"><span class="org-category">Crisis Response</span></div>
+          <div class="org-body">
+            <h3>Médecins Sans Frontières</h3>
+            <p>Providing critical medical support and humanitarian response during crises in Lebanon.</p>
+            <div class="org-tags"><span class="tag">Medical</span><span class="tag">Humanitarian</span><span class="tag">Global</span></div>
+          </div>
+          <div class="org-footer"><a href="http://www.msf.org/" target="_blank" rel="noopener" class="btn btn-sm btn-primary">Visit</a></div>
+        </div>
+
+        <div class="org-card" data-cat="Healthcare" data-name="my school pulse">
+          <div class="org-header"><span class="org-category">Healthcare</span></div>
+          <div class="org-body">
+            <h3>My School Pulse</h3>
+            <p>Supporting children with life-threatening illnesses to continue their education during treatment.</p>
+            <div class="org-tags"><span class="tag">Children</span><span class="tag">Education</span><span class="tag">Illness</span></div>
+          </div>
+          <div class="org-footer"><a href="https://myschoolpulse.com/n/" target="_blank" rel="noopener" class="btn btn-sm btn-primary">Visit</a></div>
+        </div>
+
+        <!-- ── N ── -->
+        <div class="org-card" data-cat="Education" data-name="nawaya network">
+          <div class="org-header"><span class="org-category">Education</span></div>
+          <div class="org-body">
+            <h3>Nawaya Network</h3>
+            <p>Developing entrepreneurial and soft skills for the youth, boosting startups in Lebanon.</p>
+            <div class="org-tags"><span class="tag">Youth</span><span class="tag">Startups</span><span class="tag">Beirut</span></div>
+          </div>
+          <div class="org-footer"><a href="https://nawaya.org/" target="_blank" rel="noopener" class="btn btn-sm btn-primary">Visit</a></div>
+        </div>
+
+        <!-- ── R ── -->
+        <div class="org-card" data-cat="Children" data-name="rashet kheir">
+          <div class="org-header"><span class="org-category">Children</span></div>
+          <div class="org-body">
+            <h3>Rashet Kheir</h3>
+            <p>Community hub providing support and programs for children and families in Achrafieh.</p>
+            <div class="org-tags"><span class="tag">Community</span><span class="tag">Youth</span><span class="tag">Achrafieh</span></div>
+          </div>
+          <div class="org-footer"><a href="https://rashetkheir.org/" target="_blank" rel="noopener" class="btn btn-sm btn-primary">Visit</a></div>
+        </div>
+
+        <div class="org-card" data-cat="Environment" data-name="recycle lebanon">
+          <div class="org-header"><span class="org-category">Environment</span></div>
+          <div class="org-body">
+            <h3>Recycle Lebanon</h3>
+            <p>First zero-waste shop in the Middle East makerspace, recycling initiatives, and community cleanups.</p>
+            <div class="org-tags"><span class="tag">Zero Waste</span><span class="tag">Recycling</span><span class="tag">Hamra</span></div>
+          </div>
+          <div class="org-footer"><a href="https://sustainlebanon.com/ngos/recycle-lebanon" target="_blank" rel="noopener" class="btn btn-sm btn-primary">Visit</a></div>
+        </div>
+
+        <!-- ── S ── -->
+        <div class="org-card" data-cat="Children" data-name="save the children lebanon">
+          <div class="org-header"><span class="org-category">Children</span></div>
+          <div class="org-body">
+            <h3>Save the Children Lebanon</h3>
+            <p>Creating youth opportunities and providing basic needs for the most vulnerable children in Lebanon.</p>
+            <div class="org-tags"><span class="tag">Global NGO</span><span class="tag">Education</span><span class="tag">Aid</span></div>
+          </div>
+          <div class="org-footer"><a href="https://www.savethechildren.net/" target="_blank" rel="noopener" class="btn btn-sm btn-primary">Visit</a></div>
+        </div>
+
+        <div class="org-card" data-cat="Healthcare" data-name="sesobel disabilities">
+          <div class="org-header"><span class="org-category">Healthcare</span></div>
+          <div class="org-body">
+            <h3>Sesobel</h3>
+            <p>Supporting children and adults with disabilities through rehabilitation, education, and family guidance.</p>
+            <div class="org-tags"><span class="tag">Disabilities</span><span class="tag">Rehab</span><span class="tag">Keserwan</span></div>
+          </div>
+          <div class="org-footer"><a href="https://www.sesobel.org/" target="_blank" rel="noopener" class="btn btn-sm btn-primary">Visit</a></div>
+        </div>
+
+        <div class="org-card" data-cat="Refugees" data-name="spotlight humanity">
+          <div class="org-header"><span class="org-category">Refugees</span></div>
+          <div class="org-body">
+            <h3>Spotlight Humanity</h3>
+            <p>Feeding families displaced by conflict in Syria providing hot meals and essential food packages.</p>
+            <div class="org-tags"><span class="tag">Food Aid</span><span class="tag">Syria</span><span class="tag">Displaced</span></div>
+          </div>
+          <div class="org-footer"><a href="https://www.spotlighthumanity.com" target="_blank" rel="noopener" class="btn btn-sm btn-primary">Donate</a></div>
+        </div>
+
+        <!-- ── T ── -->
+        <div class="org-card" data-cat="Education" data-name="tahaddi">
+          <div class="org-header"><span class="org-category">Education</span></div>
+          <div class="org-body">
+            <h3>Tahaddi</h3>
+            <p>Offers education, health, and psychosocial services to marginalized children and families in Beirut.</p>
+            <div class="org-tags"><span class="tag">Education</span><span class="tag">Health</span><span class="tag">Psychosocial</span></div>
+          </div>
+          <div class="org-footer"><a href="https://tahaddilebanon.org/" target="_blank" rel="noopener" class="btn btn-sm btn-primary">Visit</a></div>
+        </div>
+
+        <div class="org-card" data-cat="Education" data-name="teach for lebanon">
+          <div class="org-header"><span class="org-category">Education</span></div>
+          <div class="org-body">
+            <h3>Teach for Lebanon</h3>
+            <p>Granting access to quality education for children through trained TFL Fellows across Lebanon.</p>
+            <div class="org-tags"><span class="tag">Teaching</span><span class="tag">Youth</span><span class="tag">Achrafieh</span></div>
+          </div>
+          <div class="org-footer"><a href="https://teachforlebanon.org/" target="_blank" rel="noopener" class="btn btn-sm btn-primary">Visit</a></div>
+        </div>
+
+        <div class="org-card" data-cat="Environment" data-name="terre liban">
+          <div class="org-header"><span class="org-category">Environment</span></div>
+          <div class="org-body">
+            <h3>Terre Liban</h3>
+            <p>Grassroots environmental initiatives for a cleaner Lebanon, with a special focus on children's engagement.</p>
+            <div class="org-tags"><span class="tag">Grassroots</span><span class="tag">Children</span><span class="tag">Baabda</span></div>
+          </div>
+          <div class="org-footer"><a href="https://terreliban.org/" target="_blank" rel="noopener" class="btn btn-sm btn-primary">Visit</a></div>
+        </div>
+
+        <!-- ── U ── -->
+        <div class="org-card" data-cat="Environment" data-name="undp lebanon">
+          <div class="org-header"><span class="org-category">Environment</span></div>
+          <div class="org-body">
+            <h3>UNDP Lebanon</h3>
+            <p>Youth development, sustainability, and community development backed by the United Nations.</p>
+            <div class="org-tags"><span class="tag">UN Agency</span><span class="tag">Sustainability</span><span class="tag">Sin El Fil</span></div>
+          </div>
+          <div class="org-footer"><a href="https://www.undp.org/lebanon" target="_blank" rel="noopener" class="btn btn-sm btn-primary">Visit</a></div>
+        </div>
+
+      </div>
+
+      <div class="show-more-wrap" id="showMoreWrap">
+        <button class="btn btn-show-more" id="showMoreBtn">Show More</button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SUPPLY DRIVES -->
+  <section id="supply">
+    <div class="container">
+      <h2 class="section-title">Current Supply Drives</h2>
+      <p class="section-sub">Donated goods reach families directly. Find a drop-off near you and contribute what you can.</p>
+      <div class="drives-grid">
+
+        <div class="drive-card featured">
+          <div class="drive-badge">Urgent Need</div>
+          <h3>Medical Supplies Drive</h3>
+          <p>Collecting bandages, antiseptics, pain relievers, and basic medical equipment for hospitals in Beirut and southern Lebanon.</p>
+          <div class="drive-items">
+            <span>Bandages</span>
+            <span>Pain Relievers</span>
+            <span>Antiseptics</span>
+            <span>Gloves</span>
+            <span>Syringes</span>
+          </div>
+          <div class="drive-meta">
+            <span class="drive-org">Drop-off: Student Resource Building</span>
+            <span class="drive-deadline">Deadline: Rolling</span>
+          </div>
+          <a href="#get-involved" class="btn btn-primary btn-sm">Contribute Items</a>
+        </div>
+
+        <div class="drive-card">
+          <h3>Winter Clothing Drive</h3>
+          <p>Warm coats, blankets, and clothing for displaced families in Lebanon facing harsh winter conditions.</p>
+          <div class="drive-items">
+            <span>Coats</span>
+            <span>Blankets</span>
+            <span>Socks</span>
+            <span>Sweaters</span>
+          </div>
+          <div class="drive-meta">
+            <span class="drive-org">Drop-off: Davidson Library</span>
+            <span class="drive-deadline">Deadline: Dec 15</span>
+          </div>
+          <a href="#get-involved" class="btn btn-primary btn-sm">Contribute Items</a>
+        </div>
+
+        <div class="drive-card">
+          <h3>School Supplies Drive</h3>
+          <p>Notebooks, pencils, backpacks, and learning materials for children whose schools were damaged or destroyed.</p>
+          <div class="drive-items">
+            <span>Notebooks</span>
+            <span>Pencils</span>
+            <span>Backpacks</span>
+            <span>Rulers</span>
+          </div>
+          <div class="drive-meta">
+            <span class="drive-org">Drop-off: Santa Barbara Public Library</span>
+            <span class="drive-deadline">Deadline: Ongoing</span>
+          </div>
+          <a href="#get-involved" class="btn btn-primary btn-sm">Contribute Items</a>
+        </div>
+
+        <div class="drive-card">
+          <h3>Food Pantry Drive</h3>
+          <p>Non-perishable food items canned goods, rice, legumes, olive oil for families struggling with food insecurity.</p>
+          <div class="drive-items">
+            <span>Canned Goods</span>
+            <span>Rice</span>
+            <span>Lentils</span>
+            <span>Olive Oil</span>
+          </div>
+          <div class="drive-meta">
+            <span class="drive-org">Drop-off: Santa Barbara City College Luria Library</span>
+            <span class="drive-deadline">Deadline: Monthly</span>
+          </div>
+          <a href="#get-involved" class="btn btn-primary btn-sm">Contribute Items</a>
+        </div>
+
+      </div>
+      <div class="organize-cta">
+        <h3>Want to Organize a Drive?</h3>
+        <p>We'll help you set it up, spread the word, and connect you with the right logistics partners.</p>
+        <a href="#get-involved" class="btn btn-primary">Start a Drive</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- EVENTS -->
+  <section id="events" class="section-alt">
+    <div class="container">
+      <h2 class="section-title">Upcoming Events</h2>
+      <p class="section-sub">Come together, raise funds, and build community. Every event brings us closer to rebuilding Lebanon.</p>
+      <div class="events-list">
+
+        <div class="event-card">
+          <div class="event-date">
+            <span class="event-month">JUN</span>
+            <span class="event-day">3</span>
+          </div>
+          <div class="event-info">
+            <div class="event-type">Run & Walk</div>
+            <h3>Arab Run Club 5K Marathon</h3>
+            <p>Join students and community members for a 5K walk/run with pledge-based fundraising. All proceeds go to the Lebanese Red Cross.</p>
+            <div class="event-details">
+              <span>📍 Huntington Beach Pier</span>
+              <span>🕗 9:00 AM – 12:00 PM</span>
+              <span>🎟 Free to register (collect pledges)</span>
+            </div>
+          </div>
+          <div class="event-action">
+            <a href="https://www.instagram.com/arabrunclubla/" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Get Tickets</a>
+          </div>
+        </div>
+
+        <div class="event-card">
+          <div class="event-date">
+            <span class="event-month">JUN</span>
+            <span class="event-day">5–7</span>
+          </div>
+          <div class="event-info">
+            <div class="event-type">Cultural Festival</div>
+            <h3>St. John Maron Church OC Lebanese Festival</h3>
+            <p>Celebrate Lebanese culture with food, music, and community at one of Orange County's most beloved annual gatherings.</p>
+            <div class="event-details">
+              <span>📍 300 S Flower St, Orange, CA</span>
+              <span>🕛 11:00 AM – 11:00 PM</span>
+              <span>🎟 $35</span>
+            </div>
+          </div>
+          <div class="event-action">
+            <a href="https://www.instagram.com/saintjohnmaronmya/?hl=en" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Get Tickets</a>
+          </div>
+        </div>
+
+
+        <div class="event-card">
+          <div class="event-date">
+            <span class="event-month">JUN</span>
+            <span class="event-day">7</span>
+          </div>
+          <div class="event-info">
+            <div class="event-type">Charity Dinner</div>
+            <h3>A Night for Lebanon Annual Gala</h3>
+            <p>An elegant evening with Lebanese cuisine, live music, silent auction, and guest speakers sharing stories of hope and resilience.</p>
+            <div class="event-details">
+              <span>📍 Community Hall, Main Campus</span>
+              <span>🕖 6:30 PM – 10:00 PM</span>
+              <span>🎟 $45 / ticket</span>
+            </div>
+          </div>
+          <div class="event-action">
+            <a href="#get-involved" class="btn btn-primary btn-sm">Get Tickets</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- GET INVOLVED -->
+  <section id="get-involved" class="section-green">
+    <div class="container">
+      <div class="involved-grid">
+        <div class="involved-left">
+          <p class="involved-eyebrow">Make a difference</p>
+          <h2 class="involved-headline">Get involved.<br>Lebanon needs you.</h2>
+          <p class="involved-desc">Whether you donate, volunteer, or spread the word, every action brings Lebanon closer to recovery.</p>
+          <div class="involved-options">
+            <div class="option-card">
+              <div>
+                <h4>One-Time Donation</h4>
+                <p>Any amount helps. $10 can feed a family for a day.</p>
+              </div>
+            </div>
+            <div class="option-card">
+              <div>
+                <h4>Volunteer</h4>
+                <p>Help organize events, drives, and outreach efforts.</p>
+              </div>
+            </div>
+            <div class="option-card">
+              <div>
+                <h4>Spread the Word</h4>
+                <p>Share CedarsConnect with your network and amplify our reach.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="involved-form">
+          <h3>Stay Connected</h3>
+          <p>Join our community newsletter for updates on drives, events, and ways to help.</p>
+          <form class="signup-form" id="signupForm">
+            <div class="form-row">
+              <input type="text" placeholder="Your Name" required />
+              <input type="email" placeholder="Your Email" required />
+            </div>
+            <div class="form-row">
+              <select>
+                <option value="" disabled selected>How would you like to help?</option>
+                <option>Donate Money</option>
+                <option>Donate Supplies</option>
+                <option>Volunteer at Events</option>
+                <option>Organize a Drive</option>
+                <option>Spread the Word</option>
+              </select>
+            </div>
+            <button type="submit" class="btn btn-primary full-width">Join the Community</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#hero" class="logo logo-light">
+            <svg class="logo-cedar" viewBox="0 0 40 48" fill="none">
+              <path d="M20 2 L30 14 L26 14 L34 24 L28 24 L36 35 L22 35 L22 46 L18 46 L18 35 L4 35 L12 24 L6 24 L14 14 L10 14 Z" fill="#4caf80"/>
+            </svg>
+            <span><span class="logo-cedars">Cedars</span><span class="logo-connect">Connect</span></span>
+          </a>
+          <p>Connecting communities to trusted ways of supporting Lebanon through donations, supply drives, and fundraising events.</p>
+        </div>
+        <div class="footer-links">
+          <div class="footer-col">
+            <h4>Navigate</h4>
+            <ul>
+              <li><a href="#about">About</a></li>
+              <li><a href="#donate">Donate</a></li>
+              <li><a href="#supply">Supply Drives</a></li>
+              <li><a href="#events">Events</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Get Involved</h4>
+            <ul>
+              <li><a href="#get-involved">Volunteer</a></li>
+              <li><a href="#get-involved">Organize a Drive</a></li>
+              <li><a href="#get-involved">Newsletter</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Contact</h4>
+            <ul>
+              <li><a href="mailto:edenaoun@ucsb.edu">edenaoun@ucsb.edu</a></li>
+              <li><a href="https://www.instagram.com/eden.aoun/" target="_blank" rel="noopener">Instagram</a></li>
+              <li><a href="https://www.linkedin.com/in/edenaoun/" target="_blank" rel="noopener">LinkedIn</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 CedarsConnect · Built with purpose, for Lebanon.</p>
+        <div class="footer-flag">
+          <div class="flag-mini-red"></div>
+          <div class="flag-mini-white">
+            <svg viewBox="0 0 20 14" class="flag-mini-cedar">
+              <path d="M10 1 L13.5 5 L12 5 L14.5 8 L12.5 8 L15 11.5 L11 11.5 L11 13 L9 13 L9 11.5 L5 11.5 L7.5 8 L5.5 8 L8 5 L6.5 5 Z" fill="#007A3D"/>
+            </svg>
+          </div>
+          <div class="flag-mini-red"></div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- TOAST -->
+  <div id="toast" class="toast" role="alert"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
